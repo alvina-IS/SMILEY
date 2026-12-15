@@ -22,6 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
 <html>
     <head>
         <title>Emoji</title>
@@ -82,7 +83,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
     </body>
 </html>
 
-
+```
 ## OUTPUT
 
 <img width="1173" height="561" alt="image" src="https://github.com/user-attachments/assets/2ff5b07c-4487-4ef3-84f4-9e3c83d937e6" />
